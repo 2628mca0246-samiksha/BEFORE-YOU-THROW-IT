@@ -1,3 +1,4 @@
+
 # Before You Throw It
 
 Frontend demonstration of a waste-reduction product: identify an everyday item, understand its condition, then choose reuse, repair, donation, resale, upcycling, or recycling before disposal.
@@ -68,3 +69,7 @@ See the folders `pages/`, `css/`, `js/`, and `images/` next to this file.
 - The Bengaluru, Mumbai and Pune entries remain marked as demonstration records. Delhi / NCR records are based on publicly listed collection points; this page is not a live location or availability service.
 
 - The DIY photo URLs point to third-party image hosts. Check each host’s usage terms and replace the URLs with images you have permission to use before public deployment.
+=======
+# BEFORE-YOU-THROW-IT
+Waste reduction and sustainable disposal website
+
